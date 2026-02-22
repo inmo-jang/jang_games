@@ -1,0 +1,22 @@
+game:
+  win_score: 5
+  fps: 60
+
+ball:
+  initial_speed: 5
+  speed_increase_factor: 1.01
+  max_reflection_angle_deg: 75
+  max_speed_pct_of_paddle: 400   # ball max speed = paddle_speed × (this / 100)
+
+bricks:
+  count: 15
+
+items:
+  spawn_interval_sec: 5
+  paddle_effect_duration_sec: 4
+
+paddle:
+  base_height: 100
+  extended_height: 150
+  shortened_height: 50
+  speed: 7
