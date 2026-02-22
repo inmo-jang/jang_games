@@ -2,6 +2,8 @@
 
 A 2-player Pong-style game built with Python and pygame — featuring destructible bricks, power-up items, missile combat, and classic arcade physics.
 
+![Super Pong demo](demo.gif)
+
 ---
 
 ## Requirements
